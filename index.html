@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Personal Site</title>
+  <meta name="description" content="Personal website of Your Name. Writing about software, design, and building things.">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:title" content="Your Name">
+  <meta property="og:description" content="Personal website of Your Name. Writing about software, design, and building things.">
+  <meta property="og:image" content="/assets/images/og-default.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav container-wide">
+      <a href="/" class="site-logo">your-name</a>
+      <ul class="nav-links">
+        <li><a href="/blog/">~/blog</a></li>
+        <li><a href="/projects/">~/projects</a></li>
+        <li><a href="/about/">~/about</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="hero container">
+      <div class="terminal-block">
+        <div class="terminal-header">
+          <span class="terminal-dot"></span>
+          <span class="terminal-dot"></span>
+          <span class="terminal-dot"></span>
+          <span class="terminal-title">terminal — ~/your-name — zsh</span>
+        </div>
+        <div class="terminal-body">
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-cmd">whoami</span>
+          </div>
+          <div class="terminal-output">your-name</div>
+
+          <div class="terminal-separator">&nbsp;</div>
+
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-cmd">cat intro.txt</span>
+          </div>
+          <div class="terminal-output">Building things. Writing about it. Figuring it out as I go.</div>
+
+          <div class="terminal-separator">&nbsp;</div>
+
+          <div class="terminal-line">
+            <span class="terminal-prompt">$</span>
+            <span class="terminal-cmd">ls ~/site/</span>
+          </div>
+          <div class="terminal-output">
+            <span class="terminal-dir">blog</span>/&nbsp;&nbsp;
+            <span class="terminal-dir">projects</span>/&nbsp;&nbsp;
+            <span class="terminal-dir">about</span>/
+          </div>
+        </div>
+      </div>
+
+      <p class="hero-tagline">
+        I&rsquo;m a software developer based in [Your City]. I work on
+        [what you do] and write about things I learn along the way.
+      </p>
+    </section>
+
+    <nav class="nav-cards container-wide" aria-label="Site sections">
+      <a href="/blog/" class="nav-card">
+        <span class="nav-card-icon">$</span>
+        <span class="nav-card-path">~/blog</span>
+        <span class="nav-card-arrow">&rarr;</span>
+        <span class="nav-card-desc">Thoughts on software, design, and learning.</span>
+      </a>
+      <a href="/projects/" class="nav-card">
+        <span class="nav-card-icon">$</span>
+        <span class="nav-card-path">~/projects</span>
+        <span class="nav-card-arrow">&rarr;</span>
+        <span class="nav-card-desc">Things I&rsquo;ve built and shipped.</span>
+      </a>
+      <a href="/about/" class="nav-card">
+        <span class="nav-card-icon">$</span>
+        <span class="nav-card-path">~/about</span>
+        <span class="nav-card-arrow">&rarr;</span>
+        <span class="nav-card-desc">Who I am and how to reach me.</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide">
+      <p>&copy; 2026 Your Name &mdash; built with plain html &amp; css</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello, World — Your Name</title>
+  <meta name="description" content="Launching this site and writing about why I built it the way I did.">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:title" content="Hello, World">
+  <meta property="og:description" content="Launching this site and writing about why I built it the way I did.">
+  <meta property="og:image" content="/assets/images/og-default.jpg">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav container-wide">
+      <a href="/" class="site-logo">your-name</a>
+      <ul class="nav-links">
+        <li><a href="/blog/">~/blog</a></li>
+        <li><a href="/projects/">~/projects</a></li>
+        <li><a href="/about/">~/about</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="site-main">
+    <article class="blog-post container">
+      <header class="post-header">
+        <h1 class="post-title">Hello, World</h1>
+        <div class="post-meta">
+          <time datetime="2026-07-01">July 1, 2026</time>
+          <span class="post-dot" aria-hidden="true">&middot;</span>
+          <span>2 min read</span>
+        </div>
+      </header>
+      <div class="blog-content">
+        <p>Hi there. Welcome to my little corner of the internet.</p>
+
+<p>I built this site for a simple reason: <strong>I wanted a place to write.</strong> Not on social media. Not on a platform someone else owns. Just a quiet space where I can think out loud and share what I learn.</p>
+
+<h2>Why no JavaScript?</h2>
+
+<p>You might notice this site has zero JavaScript. No frameworks. No build pipeline with a thousand dependencies. Just HTML and CSS.</p>
+
+<p>I made this choice deliberately. The web has become incredibly complex, and for what? Most personal blogs don't need React or Vue or a CSS-in-JS solution. They need good typography and a clean layout.</p>
+
+<p>By shipping only HTML and CSS, this site:</p>
+
+<ul>
+<li><strong>Loads instantly.</strong> The entire page is smaller than a typical JavaScript bundle.</li>
+<li><strong>Works everywhere.</strong> Browsers, screen readers, text-based browsers, whatever you throw at it.</li>
+<li><strong>Won't break.</strong> No dependencies means nothing to go stale or have a security vulnerability.</li>
+</ul>
+
+<h2>The build script</h2>
+
+<p>I do use a small build script to convert Markdown into HTML pages. It's about 300 lines of JavaScript with <strong>zero npm dependencies</strong>. Just Node.js built-ins. I wrote my own Markdown parser instead of pulling in a library.</p>
+
+<p>Why? Because it's fun. And because I wanted to prove to myself that I could.</p>
+
+<h2>What I'll write about</h2>
+
+<p>I plan to write about:</p>
+
+<ul>
+<li>Software engineering and architecture</li>
+<li>Things I'm learning</li>
+<li>Books I'm reading</li>
+<li>Projects I'm building</li>
+</ul>
+
+<p>No schedule. No pressure. Just writing when I have something to say.</p>
+
+<h2>The design</h2>
+
+<p>The design is deliberately minimal. A warm off-white background, a confident blue accent, and lots of whitespace. The typography uses your system font &mdash; no web font downloads, no flash of unstyled text. It should look good on any screen.</p>
+
+<p>I took inspiration from sites like <a href="https://linear.app">Linear</a>, <a href="https://www.apple.com">Apple's design philosophy</a>, and countless personal blogs that prioritize reading over flash.</p>
+
+<hr>
+
+<p>If you've made it this far, thanks for reading. I hope you'll come back.</p>
+      </div>
+    </article>
+    <nav class="post-nav container">
+      <a href="/blog/" class="back-link">~/blog</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="container-wide">
+      <p>&copy; 2026 Your Name &mdash; built with plain html &amp; css</p>
+    </div>
+  </footer>
+</body>
+</html>
