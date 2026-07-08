@@ -352,7 +352,7 @@ function generateBlogIndex(posts) {
         `    <li class="post-item">`,
         `      <time class="post-date" datetime="${post.dateISO}">${post.dateFormatted}</time>`,
         `      <div>`,
-        `        <a href="/blog/${post.slug}/" class="post-title-link">${escapeHtml(post.title)}</a>`,
+        `        <a href="${post.slug}/" class="post-title-link">${escapeHtml(post.title)}</a>`,
         post.description
           ? `        <p class="post-excerpt">${escapeHtml(post.description)}</p>`
           : "",
@@ -373,22 +373,22 @@ function generateBlogIndex(posts) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>~/blog — Your Name</title>
   <meta name="description" content="Writing on software, design, and learning.">
-  <link rel="stylesheet" href="/assets/css/styles.css">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <meta property="og:title" content="~/blog — Your Name">
   <meta property="og:description" content="Writing on software, design, and learning.">
-  <meta property="og:image" content="/assets/images/og-default.jpg">
+  <meta property="og:image" content="../assets/images/og-default.jpg">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
   <header class="site-header">
     <nav class="site-nav container-wide">
-      <a href="/" class="site-logo">your-name</a>
+      <a href="../" class="site-logo">your-name</a>
       <ul class="nav-links">
-        <li><a href="/blog/" aria-current="page">~/blog</a></li>
-        <li><a href="/projects/">~/projects</a></li>
-        <li><a href="/about/">~/about</a></li>
+        <li><a href="./" aria-current="page">~/blog</a></li>
+        <li><a href="../projects/">~/projects</a></li>
+        <li><a href="../about/">~/about</a></li>
       </ul>
     </nav>
   </header>
@@ -401,7 +401,7 @@ function generateBlogIndex(posts) {
 ${postsHtml}
     </section>
     <div class="container-wide">
-      <a href="/" class="back-link">~/home</a>
+      <a href="../" class="back-link">~/home</a>
     </div>
   </main>
   <footer class="site-footer">
